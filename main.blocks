@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="zib$W+7@(/*+5q}+xPL2">mySprite</variable><variable type="KIND_SpriteKind" id="eL;L3F/5Lpa0ao}E-lgj">Player</variable><variable type="KIND_SpriteKind" id="Ait[leYP[XukTg:GLvXt">Projectile</variable><variable type="KIND_SpriteKind" id="~FPn4,cI#[l~K63;.Ba#">Food</variable><variable type="KIND_SpriteKind" id=".;j?[.]xa4N4s@__D2gK">Enemy</variable></variables><block type="pxt-on-start" id="iU~KfAB73VTjz+xqWPRH" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="+kUOG{-;)Tc?;Hh5)pHo"><field name="VAR" id="zib$W+7@(/*+5q}+xPL2">mySprite</field><value name="VALUE"><shadow type="math_number" id="Wvx()bw_8nnuxMKP~$7B"><field name="NUM">0</field></shadow><block type="spritescreate" id="*~!Iuzl@|jKTo@7/r-kX"><value name="img"><shadow type="screen_image_picker" id=".SB,;F~6P7GEAqngWVmM"><field name="img">img`
+f f f f f f f f f f f f f f f f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f 7 7 7 7 7 7 7 7 7 7 7 7 7 7 f 
+f f f f f f f f f f f f f f f f 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="_=%%QSYW~Tpkd%$Foy^B"><field name="MEMBER">Player</field></shadow></value></block></value></block></statement></block></xml>
